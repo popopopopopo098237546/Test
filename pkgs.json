@@ -1,0 +1,54 @@
+[
+  {
+    "titleid": "CUSA48310",
+    "version": "01.04",
+    "contentid": "UP0001-CUSA48310_00-POPPYPLAYTIMECH3",
+    "type": "game",
+    "name": "Poppy Playtime Chapter 3",
+    "icon": "http://files.catbox.moe/ugueni.png",
+    "links": ["http://archive.org/download/superpsx-poppy-playtime-ch3-ps4/Poppy.Playtime.Chapter.3.CUSA48310.pkg"],
+    "description": ["Region: USA", "Min FW: 9.00"],
+    "devs": ["Mob Entertainment"],
+    "size": "7.21GB",
+    "categories": ["PS4"]
+  },
+  {
+    "titleid": "SLUS21087",
+    "version": "01.01",
+    "contentid": "UP9000-SLUS21087_00-SLUS210870000001",
+    "type": "game",
+    "name": "MK Shaolin Monks (PS2)",
+    "icon": "https://storepkg.com/ps2/img/MORTAL%20KOMBAT%20Shaolin%20Monks.jpg",
+    "links": ["https://www.mediafire.com/file/wfacphlf8pbg0n1/UP9000-SLUS21087_00-SLUS210870000001-A0101-V0100.pkg/file"],
+    "description": ["Clásico de PS2 convertido para PS4"],
+    "devs": ["Midway"],
+    "size": "3.5GB",
+    "categories": ["PS2"]
+  },
+  {
+    "titleid": "CUSA00411",
+    "version": "01.27",
+    "contentid": "UP0001-CUSA00411_00-GTAV000000000000",
+    "type": "game",
+    "name": "Grand Theft Auto 3 LAT (PS2)",
+    "icon": "https://storepkg.com/ps2/img/gta3-ps2-lat-cover.jpg",
+    "links": ["https://www.mediafire.com/file/gml0nqsqnqdlz2h/GrandTheftAuto-III-LAT-PS2toPS4.pkg/file"],
+    "description": ["GTA 3 con textos en Latino"],
+    "devs": ["Rockstar Games"],
+    "size": "2.1GB",
+    "categories": ["PS2"]
+  },
+  {
+    "titleid": "SLUS94423",
+    "version": "01.00",
+    "contentid": "IV0000-SLUS94423_00-APEESCAPE0000001",
+    "type": "game",
+    "name": "APE ESCAPE (PS1)",
+    "icon": "https://storepkg.com/ps2/img/apescape.jpg",
+    "links": ["https://www.mediafire.com/file/vnpp6pc1hhlt7fd/%255BSLUS94423%255D%255BPS1%255D-Ape_Escape.pkg/file"],
+    "description": ["Clásico de PS1"],
+    "devs": ["Sony"],
+    "size": "600MB",
+    "categories": ["PS2", "PS1"]
+  }
+]
